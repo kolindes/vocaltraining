@@ -2,89 +2,107 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Vocal Training — Pitch Coach</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Vocal Training — Pitch Coach: a fully on-device iOS pitch trainer for singers. Support and privacy.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="description" content="Get help with Vocal Training for iPhone. Learn how to hear your note, practice with a singer, and use Co-sing with headphones.">
 <link rel="icon" href="data:,">
+<title>Vocal Training · Support and sound credits</title>
 <style>
-  :root { color-scheme: light dark; }
-  *, *::before, *::after { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    -webkit-font-smoothing: antialiased;
-    line-height: 1.55;
-    background: #0a0a10;
-    color: #f2f2f5;
-    padding: 56px 24px 64px;
-    max-width: 660px;
-    margin: 0 auto;
-  }
-  h1 {
-    font-size: 1.9rem;
-    line-height: 1.2;
-    letter-spacing: -0.015em;
-    margin: 0 0 0.4rem;
-    font-weight: 700;
-  }
-  .tagline {
-    color: #a4a4bd;
-    font-size: 1.05rem;
-    margin: 0 0 2rem;
-  }
-  h2 {
-    font-size: 0.82rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: #a4a4bd;
-    margin: 2.4rem 0 0.6rem;
-    font-weight: 600;
-  }
-  p { margin: 0.6rem 0; }
-  a {
-    color: #a89bff;
-    text-decoration: none;
-    border-bottom: 1px solid rgba(168,155,255,0.35);
-  }
-  a:hover { border-bottom-color: currentColor; }
-  .mailto {
-    display: inline-block;
-    margin-top: 0.2rem;
-    font-size: 1.05rem;
-    font-weight: 600;
-  }
-  footer {
-    margin-top: 3rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid rgba(255,255,255,0.08);
-    color: #8b8ba0;
-    font-size: 0.85rem;
-  }
-  @media (prefers-color-scheme: light) {
-    body     { background: #fafafd; color: #101014; }
-    .tagline { color: #55556e; }
-    h2       { color: #55556e; }
-    a        { color: #6852ff; border-bottom-color: rgba(104,82,255,0.3); }
-    footer   { color: #6a6a80; border-top-color: rgba(0,0,0,0.08); }
-  }
+:root { color-scheme:dark light; --base:#10101a; --card:#1c1b30; --ink:#f6f4ff; --muted:#c1bfd6; --line:#413f59; --mint:#76efd6; --lavender:#c9beff; --button:#c4b4ff; }
+* { box-sizing:border-box }
+body { margin:0; background:radial-gradient(ellipse 90% 30rem at 78% 0%,#352c634d,transparent),var(--base); color:var(--ink); font:100%/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif }
+main,header,footer { max-width:47rem; margin:auto; padding-inline:clamp(1.2rem,5vw,3rem) }
+header,nav,footer { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.65rem 1.3rem }
+header { padding-block:1.4rem; font-size:.94rem }
+header strong { display:flex; align-items:center; gap:.6rem; font-size:1.06rem; letter-spacing:-.025em }
+.logo { width:2.2rem; height:2.2rem; background:var(--button); border-radius:32%; display:grid; place-content:center }
+a { color:var(--lavender); text-decoration-thickness:1px; text-underline-offset:.2em; overflow-wrap:anywhere }
+a:focus-visible,summary:focus-visible { outline:3px solid var(--mint); outline-offset:5px }
+h1,h2,h3,p { margin:0 }
+h1 { font-size:clamp(2.5rem,7vw,4rem); max-width:14ch; line-height:1.04; letter-spacing:-.05em }
+h2 { line-height:1.2; font-size:1.6rem; letter-spacing:-.025em; padding-bottom:.7em }
+h3 { font-size:1.12rem; margin-bottom:.4rem }
+p { color:var(--muted) }
+p+p { margin-top:.75rem }
+.hero { padding:clamp(2.25rem,7vw,4rem) 0 2rem }
+.hero p { font-size:1.125rem; max-width:32em; margin:1.2rem 0 }
+.hero em { color:var(--mint); font-style:normal }
+.mail { display:inline-block; background:var(--button); color:#18132e; padding:.8rem 1.2rem; max-width:100%; border-radius:2rem; font-weight:650; text-decoration:none }
+section { padding:1.75rem 0; scroll-margin-top:1.5rem }
+details { border-top:1px solid var(--line); padding:1rem .05rem }
+details:last-of-type { border-bottom:1px solid var(--line) }
+summary { font-weight:600; cursor:pointer; line-height:1.4 }
+summary::marker { color:var(--mint) }
+details p { margin-top:.75rem }
+article { margin:1rem 0; background:var(--card); padding:1.3rem; border-radius:1.25rem }
+.download { display:inline-block; margin-top:.8rem; color:var(--mint); font-weight:600 }
+small { color:var(--muted); margin-left:.3rem; white-space:nowrap }
+footer { padding-block:1.75rem 3rem; font-size:.9rem; color:var(--muted) }
+@media(prefers-color-scheme:light) { :root { --base:#faf9ff; --card:#edeafa; --ink:#181530; --muted:#49465c; --line:#cbc6db; --lavender:#51349f; --mint:#006355 } body { background:var(--base) } }
 </style>
 </head>
 <body>
-  <h1>Vocal Training — Pitch Coach</h1>
-  <p class="tagline">A fully on-device pitch coach for singers on iPhone.</p>
-
-  <p>See your voice on a hand-engraved grand staff, hold a note in tune to score, and work through solfège scales, warm-ups and folk melodies at your own pace. Your voice is heard and analyzed on your iPhone — never recorded, saved, or transmitted anywhere.</p>
-
-  <h2>Get help</h2>
-  <p>Every message is read personally. When reporting a bug, please include your device model, iOS version, and the app version (Settings → About).</p>
-  <p><a class="mailto" href="mailto:sergeynicko@gmail.com?subject=Vocal%20Training%20%E2%80%94%20Support">sergeynicko@gmail.com</a></p>
-  <p>We usually reply within two business days.</p>
-
-  <h2>Privacy</h2>
-  <p>Read the full <a href="privacy/">privacy policy</a>.</p>
-
-  <footer>
-    &copy; 2026 Sergey Anisimov. All rights reserved.
-  </footer>
+<header>
+  <strong><span class="logo" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#201748" stroke-width="2.5" stroke-linecap="round"><path d="M3 10v4M7.5 6v12M12 3v18M16.5 8v8M21 10v4"/></svg></span>Vocal Training</strong>
+  <nav aria-label="Support"><a href="#help">Help</a><a href="#sounds">Sounds</a><a href="privacy/">Privacy</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <h1>Practice at <em>your own pace.</em></h1>
+    <p>Hear a note on your iPhone, sing it back and watch your pitch on the staff. For help with Vocal Training, email us or choose Report a bug in Settings.</p>
+    <a class="mail" href="mailto:sergeynicko@gmail.com?subject=Vocal%20Training%20support">sergeynicko@gmail.com</a>
+  </section>
+  <section id="help">
+    <h2>Practice help</h2>
+    <details open>
+      <summary>How do I try a single note?</summary>
+      <p>In Practice, choose a comfortable note. Tap Hear to listen, then start singing on a steady vowel. The staff shows whether your voice is above or below the target.</p>
+    </details>
+    <details>
+      <summary>How do I hear a singing voice?</summary>
+      <p>In version 1.1, tap the instrument next to Hear and choose Voice. Tap the singer to listen to examples. The same singer is available in Lessons when you choose Voice there. Each tab remembers its own instrument.</p>
+    </details>
+    <details>
+      <summary>Why does Co-sing ask for headphones?</summary>
+      <p>Headphones keep the guide out of the microphone. In version 1.1, choose Voice or Piano in Practice, connect headphones and tap Co-sing. Check your output, set your timing and start when ready. Tap Cancel Co-sing to stop.</p>
+    </details>
+    <details>
+      <summary>Where are the pentatonic scales?</summary>
+      <p>In version 1.1, open Lessons, tap Library and select Pentatonic. Choose Major Pentatonic or Minor Pentatonic, then use Key and the octave buttons to find your range. Auto plays the whole phrase. Learn waits for you.</p>
+    </details>
+    <details>
+      <summary>Why is the meter still?</summary>
+      <p>Check that listening is active. On your iPhone, go to Settings → Privacy &amp; Security → Microphone and allow Vocal Training. Try again in a quiet room. You can listen to an example without enabling the microphone.</p>
+    </details>
+    <details>
+      <summary>What should I include in a bug report?</summary>
+      <p>Describe what you tapped, what you expected and what happened. The app version is at the bottom of Settings. Your iPhone model and iOS version can help. You do not need to send a recording or any account credentials.</p>
+    </details>
+  </section>
+  <section id="sounds">
+    <h2>Sound credits and downloads</h2>
+    <p>These are the adapted recordings used in Vocal Training 1.1. Each download contains audio files, credits and a catalog. The licenses below cover the recordings. The performers and creators do not endorse this app.</p>
+    <article>
+      <h3>Eight singing voices</h3>
+      <p><a href="https://zenodo.org/records/1203819">VocalSet: A Singing Voice Dataset</a>, version 1.1 (2018), by Julia Wilkins, Prem Seetharaman, Alison Wahl and Bryan Pardo. We selected syllables and vowels, blended and tuned each singer’s recordings, adjusted levels and added fades and loop markers. The same samples are used for the vocal examples in the App Store preview.</p>
+      <p><a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International</a></p>
+      <a class="download" href="Vocal-Training-Voices-CC-BY-4.0.zip">Download 128 voice samples</a> <small>ZIP · 9.3 MB</small>
+    </article>
+    <article>
+      <h3>Grand piano</h3>
+      <p><a href="https://github.com/sfzinstruments/SalamanderGrandPiano">Salamander Grand Piano</a> by Alexander Holm. We trimmed, level-matched and tuned the samples for note playback and prepared loops for sustained notes.</p>
+      <p><a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 Unported</a></p>
+      <a class="download" href="Vocal-Training-Piano-CC-BY-3.0.zip">Download 17 piano samples</a> <small>ZIP · 1.9 MB</small>
+    </article>
+    <article>
+      <h3>Violin, cello and flute</h3>
+      <p><a href="https://github.com/sgossner/VSCO-2-CE">VSCO 2 Community Edition</a> by Versilian Studios. We prepared tuned, looped excerpts, including a lower-register flute sound.</p>
+      <p><a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a></p>
+      <a class="download" href="Vocal-Training-Ensemble-CC0.zip">Download 33 instrument samples</a> <small>ZIP · 19 MB</small>
+    </article>
+    <p>Vocal Training generates its Pure and Drone sounds on your iPhone.</p>
+  </section>
+</main>
+<footer><span>© 2026 Sergey Anisimov</span><a href="privacy/">Privacy policy</a><a href="https://apps.apple.com/app/id6789551154">View on the App Store</a></footer>
 </body>
 </html>
